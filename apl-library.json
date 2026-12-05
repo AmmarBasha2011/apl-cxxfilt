@@ -1,0 +1,20 @@
+{
+  "name": "cxxfilt",
+  "package": "cxxfilt",
+  "version": "1.0.0",
+  "title": "مكتبة cxxfilt — مكتبة cxxfilt للغة APL للغة APL",
+  "description": "مكتبة cxxfilt للغة APL. كلمات عربية للغة APL تلف حزمة cxxfilt.",
+  "entry": "cxxfilt_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cxxfilt"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cxxfilt"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cxxfilt"
+}
