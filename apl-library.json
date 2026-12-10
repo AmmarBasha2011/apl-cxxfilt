@@ -3,7 +3,7 @@
  "package": "cxxfilt",
  "version": "1.0.0",
  "title": "مكتبة cxxfilt للغة APL",
- "description": "مكتبة cxxfilt للغة APL. كلمات عربية للغة APL تلف حزمة cxxfilt.",
+ "description": "فك تشفير أسماء C++ المشفّرة بأسماء عربية: النص والبايتات.",
  "entry": "cxxfilt_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
